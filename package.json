@@ -1,0 +1,31 @@
+{
+  "name": "webm-preview",
+  "displayName": "WebM Preview",
+  "description": "Preview .webm video files in VS Code",
+  "version": "0.0.7",
+  "publisher": "local",
+  "engines": {
+    "vscode": "^1.80.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [],
+  "main": "./extension.js",
+  "contributes": {
+    "customEditors": [
+      {
+        "viewType": "webmPreview.player",
+        "displayName": "WebM Preview",
+        "selector": [
+          { "filenamePattern": "*.webm" },
+          { "filenamePattern": "*.mp4" },
+          { "filenamePattern": "*.mov" },
+          { "filenamePattern": "*.mkv" },
+          { "filenamePattern": "*.ogv" }
+        ],
+        "priority": "default"
+      }
+    ]
+  }
+}
